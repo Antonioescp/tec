@@ -19,6 +19,7 @@ internal static class NativeMethods
     public const uint PM_NOREMOVE = 0x0000;
 
     public const uint EVENT_OBJECT_SHOW = 0x8002;
+    public const uint EVENT_OBJECT_FOCUS = 0x8005;
     public const uint WINEVENT_OUTOFCONTEXT = 0x0000;
     public const uint WINEVENT_SKIPOWNPROCESS = 0x0002;
     public const int OBJID_WINDOW = 0;

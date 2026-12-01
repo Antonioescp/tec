@@ -79,7 +79,7 @@ public static class EvidenceSessionFactory
         var sources = CreateSources(settings, [.. targets.ProcessIds], clock);
         owned.AddRange(sources);
 
-        var focusTracker = new FocusTracker(clock);
+        var focusTracker = new FocusTracker(clock, targets.ProcessIds);
         focusTracker.Start();
         owned.Add(focusTracker);
 
